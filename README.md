@@ -119,6 +119,7 @@ Newly added projects are marked with 📌.
 - 📌[nv-ingest](https://github.com/NVIDIA/nv-ingest) (`NVIDIA`) ![](https://img.shields.io/github/stars/NVIDIA/nv-ingest.svg?style=social) NVIDIA Ingest is an early access set of microservices for parsing hundreds of thousands of complex, messy unstructured PDFs and other enterprise documents into metadata and text to embed into retrieval systems.
 
 ## LLM Testing / Monitoring
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) (`NeoMundi`) ![](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi.svg?style=social) Compare two local n8n mission fixtures with controlled token counts.
 - [promptflow](https://github.com/microsoft/promptflow) (`Microsoft`) ![](https://img.shields.io/github/stars/microsoft/promptflow.svg?style=social) Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.
 - [langfuse](https://github.com/langfuse/langfuse) (`Langfuse`) ![](https://img.shields.io/github/stars/langfuse/langfuse.svg?style=social) Open source LLM engineering platform: Observability, metrics, evals, prompt management, playground, datasets. Integrates with LlamaIndex, Langchain, OpenAI SDK, LiteLLM, and more.
 - [evidently](https://github.com/evidentlyai/evidently) (`EvidentlyAI`) ![](https://img.shields.io/github/stars/evidentlyai/evidently.svg?style=social) Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.
